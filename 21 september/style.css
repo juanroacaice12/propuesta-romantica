@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f8bbd0;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+}
+
+.titulo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3em;
+  color: #d81b60;
+  margin: 20px 0;
+  text-shadow: 2px 2px 6px #fff;
+}
+
+.subtitulo {
+  font-size: 1.5em;
+  color: #6a1b9a;
+}
+
+.notificacion, .aventura, .si, .no {
+  margin-top: 20px;
+  padding: 15px 25px;
+  background-color: #ec407a;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.si {
+  background-color: #43a047;
+}
+
+.no {
+  background-color: #e53935;
+  position: absolute;
+}
+
+.aventura:hover, .notificacion:hover, .si:hover {
+  transform: scale(1.05);
+}
+
+.carta {
+  display: none;
+  margin: 30px auto;
+  max-width: 600px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+  font-size: 20px;
+  font-family: 'Great Vibes', cursive;
+  line-height: 1.8;
+  color: #444;
+}
+
+.imagen-salchipapa img {
+  width: 200px;
+  max-width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.input-clave {
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  margin: 10px;
+}
+
+/* Parte Vietnam */
+#vietnamParte {
+  display: none;
+  position: relative;
+  min-height: 100vh;
+  background: #f8bbd0;
+  text-align: center;
+  overflow: hidden;
+}
+
+#vietnamParte::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Vietnam.svg') center/contain no-repeat;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+#vietnamParte h1,
+#vietnamParte button {
+  position: relative;
+  z-index: 1;
+}
+
+/* Popup */
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.popup-contenido {
+  background: white;
+  margin: 5% auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.5);
+  animation: fadeIn 0.5s ease-in-out;
+  position: relative;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Rosas cayendo */
+.rosa {
+  position: fixed;
+  top: -50px;
+  font-size: 30px;
+  animation: caer 5s linear infinite;
+  color: white;
+}
+
+@keyframes caer {
+  from { transform: translateY(-50px) rotate(0deg); }
+  to { transform: translateY(100vh) rotate(360deg); }
+}

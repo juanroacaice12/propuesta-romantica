@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mensaje Especial 💌</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Primera parte -->
+  <div id="primeraParte">
+    <h1 class="titulo">💖 Un regalo especial para ti 💖</h1>
+    <button class="notificacion" id="btnNotificacion">🔔 ¡Tienes un mensaje especial!</button>
+
+    <div class="carta" id="carta">
+      <p>
+        Mi amor, sé que no todos los días serán un sol radiante, ni en la vida, ni en el trabajo y tampoco en la relación.  
+        Pero algo te puedo asegurar, y es que en cada día de esos grises, fríos, donde el enojo, la irritabilidad, el estrés y la poca luz aparezcan, ahí estaré yo en cada paso tuyo.  
+        No solo como tu novio, sino como tu bastón. Porque cuando el mundo se cae, nadie viene a rescatarlo a uno, pero si puedo servir de algo para ti, ahí estaré.  
+        Estos días han sido raros, un poco fríos en la relación, pero la calentaré con todo el amor que tengo, y sé que tú lo sentirás, mi amor hermosa.  
+        Estoy muy feliz de estar contigo y de poder cumplir la meta de ser una gran pareja. 💛
+      </p>
+    </div>
+
+    <button class="aventura" id="btnAventura">🌟 ¿Quieres iniciar esta nueva aventura? 🌟</button>
+  </div>
+
+  <!-- Segunda parte -->
+  <div id="segundaParte" style="display:none;">
+    <h1 class="titulo">🎉 Feliz día del amor y la amistad 🎉</h1>
+    <h2 class="subtitulo">Porque en nuestra relación seré tu confidente, amante, mejor amigo y novio 💖</h2>
+    <div class="imagen-salchipapa">
+      <img src="WhatsApp Image 2025-09-19 at 6.46.22 PM.jpeg" alt="Pedido confirmado: Salchipapa" />
+      <p class="confirmacion">✅ Pedido confirmado: Una salchipapa especial para ti 😍</p>
+    </div>
+    <button class="aventura" id="btnCofre">🔓 Abrir cofre</button>
+  </div>
+
+  <!-- Cofre / Clave -->
+  <div id="cofreParte" style="display:none;">
+    <h1 class="titulo">🔐 Ingresa la clave para abrir el cofre</h1>
+    <input type="text" id="clave" placeholder="Escribe el país..." class="input-clave">
+    <button class="aventura" id="btnValidarClave">Abrir</button>
+    <p id="errorClave" style="color:red; display:none;">❌ Clave incorrecta, intenta de nuevo</p>
+  </div>
+
+  <!-- Parte Vietnam -->
+  <div id="vietnamParte">
+    <h1 class="titulo">“… pero ámame en Vietnam” 🇻🇳</h1>
+    <button class="aventura" id="btnPropuesta">💍 Tengo una propuesta para ti</button>
+  </div>
+
+  <!-- Popup propuesta boda -->
+  <div id="popup" class="popup">
+    <div class="popup-contenido">
+      <span class="cerrar" id="cerrarPopup">&times;</span>
+      <h2>👰 Te espero vestida de blanco</h2>
+      <p>📅 19 de febrero</p>
+      <p>🕒 Hora: por definir</p>
+      <p>📍 Lugar: por definir</p>
+      <h3>¡Te espero, no faltes! 💖</h3>
+
+      <!-- Pregunta de matrimonio -->
+      <div class="pregunta">
+        <h2>💖 ¿Te quieres casar conmigo? 💖</h2>
+        <button id="btnSi" class="si">Sí 💍</button>
+        <button id="btnNo" class="no">No ❌</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Música -->
+  <audio id="musica" loop>
+    <source src="i_igo_quintero_-_Si_No_Est_s_(mp3.pm).mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
